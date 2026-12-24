@@ -36,7 +36,7 @@ Telegram-бот ───┘     │                              │
 Нужны Python 3.12+, Git и свой Telegram-аккаунт с доступом к AI Copywriter. Для локального запуска используется пользовательская Premium-сессия. Наличие подписки само по себе не подтверждает доступность метода для аккаунта.
 
 ```bash
-git clone https://github.com/proger-exe/cocoon-lite.git
+git clone https://github.com/amirs-dev/cocoon-lite.git
 cd cocoon-lite
 python3 -m venv .venv
 source .venv/bin/activate

@@ -1,6 +1,5 @@
 import asyncio
 import os
-from getpass import getpass
 from dotenv import load_dotenv
 from pyrogram import Client
 

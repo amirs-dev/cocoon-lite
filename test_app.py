@@ -490,7 +490,8 @@ def test_context_disabled_does_not_append_reply_quote(tmp_path, guest):
         bot.call = AsyncMock()
         message = {'message_id': 3, 'chat': {'id': 8, 'type': 'group'}, 'from': {'id': 42},
                    'text': '@testbot 2+2', 'reply_to_message': {'from': {'id': 7}, 'text': 'Do not send this quote'}}
-        if guest: message['guest_query_id'] = 'g1'
+        if guest:
+            message['guest_query_id'] = 'g1'
         await bot.handle({'guest_message' if guest else 'message': message})
         assert e.client.invoke.call_args.args[0].tone.custom_prompt == '2+2'
         data = bot.call.call_args.kwargs
